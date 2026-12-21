@@ -152,6 +152,16 @@
       "sha256": "ceabe88942567f0c4cf6006ff47f1a92153f0a30131ab3ee8749eec4569075d0"
     },
     {
+      "id": "warrior-fury-variant-148e93c2d234",
+      "class_id": "warrior",
+      "class_name": "战士",
+      "spec_id": "fury-variant-148e93c2d234",
+      "spec_name": "狂暴",
+      "title": "狂暴战",
+      "path": "sequences/warrior/fury-variant-148e93c2d234.txt",
+      "sha256": "ceabe88942567f0c4cf6006ff47f1a92153f0a30131ab3ee8749eec4569075d0"
+    },
+    {
       "id": "warrior-protection",
       "class_id": "warrior",
       "class_name": "战士",
