@@ -152,16 +152,6 @@
       "sha256": "ceabe88942567f0c4cf6006ff47f1a92153f0a30131ab3ee8749eec4569075d0"
     },
     {
-      "id": "warrior-fury-variant-no-charge",
-      "class_id": "warrior",
-      "class_name": "战士",
-      "spec_id": "fury-variant-no-charge",
-      "spec_name": "狂暴",
-      "title": "狂暴战（无冲锋拦截）",
-      "path": "sequences/warrior/fury-variant-no-charge.txt",
-      "sha256": "3a6200d41ecf0d765a731c3b053b08fc9b3a1a0036507b3a923b3eea13221d70"
-    },
-    {
       "id": "warrior-protection",
       "class_id": "warrior",
       "class_name": "战士",
