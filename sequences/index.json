@@ -1,185 +1,185 @@
 {
-    "schema":  1,
-    "sequences":  [
-                      {
-                          "id":  "druid-balance",
-                          "class_id":  "druid",
-                          "class_name":  "德鲁伊",
-                          "spec_id":  "balance",
-                          "spec_name":  "平衡",
-                          "title":  "鸟德",
-                          "path":  "sequences/druid/balance.txt",
-                          "sha256":  "f90df8f9b120911e597d3e9f32ed22a32be128f726cc11cfaaa506859d19614f"
-                      },
-                      {
-                          "id":  "druid-feral",
-                          "class_id":  "druid",
-                          "class_name":  "德鲁伊",
-                          "spec_id":  "feral",
-                          "spec_name":  "野性",
-                          "title":  "猫德",
-                          "path":  "sequences/druid/feral.txt",
-                          "sha256":  "d51b7749259f9b2a2c0d1758e205152a94ab34feda8039596b65ab159bf1bfe0"
-                      },
-                      {
-                          "id":  "druid-guardian",
-                          "class_id":  "druid",
-                          "class_name":  "德鲁伊",
-                          "spec_id":  "guardian",
-                          "spec_name":  "守护",
-                          "title":  "熊德（满级）",
-                          "path":  "sequences/druid/guardian.txt",
-                          "sha256":  "e207071dead4a01cb244ea70a09b059012c931d2a9cb93da60bdb30848bd7a0a"
-                      },
-                      {
-                          "id":  "druid-guardian-variant-leveling",
-                          "class_id":  "druid",
-                          "class_name":  "德鲁伊",
-                          "spec_id":  "guardian-variant-leveling",
-                          "spec_name":  "守护",
-                          "title":  "熊德（1-40练级）",
-                          "path":  "sequences/druid/guardian-variant-leveling.txt",
-                          "sha256":  "721568110c580a06f48ae98a95bdbbbfb1d4dbe3df9150505078d397e5b7c680"
-                      },
-                      {
-                          "id":  "hunter-beast-mastery",
-                          "class_id":  "hunter",
-                          "class_name":  "猎人",
-                          "spec_id":  "beast-mastery",
-                          "spec_name":  "野兽控制",
-                          "title":  "兽王猎",
-                          "path":  "sequences/hunter/beast-mastery.txt",
-                          "sha256":  "68897c6f3fcd91b56d99f4471030f03402fecdf5bdbc8cc4afa94af19d9eb112"
-                      },
-                      {
-                          "id":  "hunter-survival",
-                          "class_id":  "hunter",
-                          "class_name":  "猎人",
-                          "spec_id":  "survival",
-                          "spec_name":  "生存",
-                          "title":  "生存猎",
-                          "path":  "sequences/hunter/survival.txt",
-                          "sha256":  "cc91da6cc4d104e09b345dc5c9c11731ecc51300d5bcb48fdaf2b5b061988755"
-                      },
-                      {
-                          "id":  "mage-arcane",
-                          "class_id":  "mage",
-                          "class_name":  "法师",
-                          "spec_id":  "arcane",
-                          "spec_name":  "奥术",
-                          "title":  "奥法",
-                          "path":  "sequences/mage/arcane.txt",
-                          "sha256":  "5266bb616863588924e93d69a86e5da518cdae87faeeb0e82de39dfbe3b03094"
-                      },
-                      {
-                          "id":  "paladin-protection",
-                          "class_id":  "paladin",
-                          "class_name":  "圣骑士",
-                          "spec_id":  "protection",
-                          "spec_name":  "防护",
-                          "title":  "防骑（常规）",
-                          "path":  "sequences/paladin/protection.txt",
-                          "sha256":  "d02e45f0f247581385e470c1319abff98e28db1fa355d24d8d90b044553b8dc3"
-                      },
-                      {
-                          "id":  "paladin-protection-variant-wisdom",
-                          "class_id":  "paladin",
-                          "class_name":  "圣骑士",
-                          "spec_id":  "protection-variant-wisdom",
-                          "spec_name":  "防护",
-                          "title":  "防骑（智慧圣印）",
-                          "path":  "sequences/paladin/protection-variant-wisdom.txt",
-                          "sha256":  "3271a3b62843c1d4101a17d779a70b927d3ccb9c0001866c5fc4b3ebedccdeb9"
-                      },
-                      {
-                          "id":  "paladin-retribution",
-                          "class_id":  "paladin",
-                          "class_name":  "圣骑士",
-                          "spec_id":  "retribution",
-                          "spec_name":  "惩戒",
-                          "title":  "惩戒骑（常规）",
-                          "path":  "sequences/paladin/retribution.txt",
-                          "sha256":  "ff8f2ef733e8781240a344315454d8f49b32dfbceb93fd2986118f2029dea7ed"
-                      },
-                      {
-                          "id":  "paladin-retribution-variant-leveling",
-                          "class_id":  "paladin",
-                          "class_name":  "圣骑士",
-                          "spec_id":  "retribution-variant-leveling",
-                          "spec_name":  "惩戒",
-                          "title":  "惩戒骑（1-60练级）",
-                          "path":  "sequences/paladin/retribution-variant-leveling.txt",
-                          "sha256":  "d09ac214839ffc6eb8ca0d3e77193b1cd06026cebcbc90ed6bffa0240351ab56"
-                      },
-                      {
-                          "id":  "rogue-assassination",
-                          "class_id":  "rogue",
-                          "class_name":  "潜行者",
-                          "spec_id":  "assassination",
-                          "spec_name":  "奇袭",
-                          "title":  "毁伤贼",
-                          "path":  "sequences/rogue/assassination.txt",
-                          "sha256":  "9fdfdfc5ed3258deec62dc91b5475edabbb0922c222940093871169cc086377f"
-                      },
-                      {
-                          "id":  "rogue-outlaw",
-                          "class_id":  "rogue",
-                          "class_name":  "潜行者",
-                          "spec_id":  "outlaw",
-                          "spec_name":  "狂徒",
-                          "title":  "战斗剑贼",
-                          "path":  "sequences/rogue/outlaw.txt",
-                          "sha256":  "8fcb07ad2f06adf1825401e8425b8aad92f5f0c8fa0cce8c589c933050c4e0b3"
-                      },
-                      {
-                          "id":  "warrior-arms",
-                          "class_id":  "warrior",
-                          "class_name":  "战士",
-                          "spec_id":  "arms",
-                          "spec_name":  "武器",
-                          "title":  "武器战",
-                          "path":  "sequences/warrior/arms.txt",
-                          "sha256":  "3ca7a8739085e5ea1ccb40a33d14c33216027a08b1e437d76b5439ea8465a3ed"
-                      },
-                      {
-                          "id":  "warrior-fury",
-                          "class_id":  "warrior",
-                          "class_name":  "战士",
-                          "spec_id":  "fury",
-                          "spec_name":  "狂暴",
-                          "title":  "狂暴战（常规）",
-                          "path":  "sequences/warrior/fury.txt",
-                          "sha256":  "317e52531ce163629213407af2a8e670986690ab5956c3212076c0a82c2e65a9"
-                      },
-                      {
-                          "id":  "warrior-fury-variant-no-charge",
-                          "class_id":  "warrior",
-                          "class_name":  "战士",
-                          "spec_id":  "fury-variant-no-charge",
-                          "spec_name":  "狂暴",
-                          "title":  "狂暴战（无冲锋拦截）",
-                          "path":  "sequences/warrior/fury-variant-no-charge.txt",
-                          "sha256":  "3a6200d41ecf0d765a731c3b053b08fc9b3a1a0036507b3a923b3eea13221d70"
-                      },
-                      {
-                          "id":  "warrior-protection",
-                          "class_id":  "warrior",
-                          "class_name":  "战士",
-                          "spec_id":  "protection",
-                          "spec_name":  "防护",
-                          "title":  "防战（常规）",
-                          "path":  "sequences/warrior/protection.txt",
-                          "sha256":  "d113d8021f29779238940c7fb157b081d07821505a7b13721ca29a607f1afb1d"
-                      },
-                      {
-                          "id":  "warrior-protection-variant-revenge",
-                          "class_id":  "warrior",
-                          "class_name":  "战士",
-                          "spec_id":  "protection-variant-revenge",
-                          "spec_name":  "防护",
-                          "title":  "复仇战",
-                          "path":  "sequences/warrior/protection-variant-revenge.txt",
-                          "sha256":  "796b768594abc1800040943d19eef28e55b29b31a6d1e35ee067f5ac33a27617"
-                      }
-                  ]
+  "schema": 1,
+  "sequences": [
+    {
+      "id": "druid-balance",
+      "class_id": "druid",
+      "class_name": "德鲁伊",
+      "spec_id": "balance",
+      "spec_name": "平衡",
+      "title": "鸟德",
+      "path": "sequences/druid/balance.txt",
+      "sha256": "f90df8f9b120911e597d3e9f32ed22a32be128f726cc11cfaaa506859d19614f"
+    },
+    {
+      "id": "druid-feral",
+      "class_id": "druid",
+      "class_name": "德鲁伊",
+      "spec_id": "feral",
+      "spec_name": "野性",
+      "title": "猫德",
+      "path": "sequences/druid/feral.txt",
+      "sha256": "d51b7749259f9b2a2c0d1758e205152a94ab34feda8039596b65ab159bf1bfe0"
+    },
+    {
+      "id": "druid-guardian",
+      "class_id": "druid",
+      "class_name": "德鲁伊",
+      "spec_id": "guardian",
+      "spec_name": "守护",
+      "title": "熊德（满级）",
+      "path": "sequences/druid/guardian.txt",
+      "sha256": "e207071dead4a01cb244ea70a09b059012c931d2a9cb93da60bdb30848bd7a0a"
+    },
+    {
+      "id": "druid-guardian-variant-leveling",
+      "class_id": "druid",
+      "class_name": "德鲁伊",
+      "spec_id": "guardian-variant-leveling",
+      "spec_name": "守护",
+      "title": "熊德（1-40练级）",
+      "path": "sequences/druid/guardian-variant-leveling.txt",
+      "sha256": "721568110c580a06f48ae98a95bdbbbfb1d4dbe3df9150505078d397e5b7c680"
+    },
+    {
+      "id": "hunter-beast-mastery",
+      "class_id": "hunter",
+      "class_name": "猎人",
+      "spec_id": "beast-mastery",
+      "spec_name": "野兽控制",
+      "title": "兽王猎",
+      "path": "sequences/hunter/beast-mastery.txt",
+      "sha256": "68897c6f3fcd91b56d99f4471030f03402fecdf5bdbc8cc4afa94af19d9eb112"
+    },
+    {
+      "id": "hunter-survival",
+      "class_id": "hunter",
+      "class_name": "猎人",
+      "spec_id": "survival",
+      "spec_name": "生存",
+      "title": "生存猎",
+      "path": "sequences/hunter/survival.txt",
+      "sha256": "cc91da6cc4d104e09b345dc5c9c11731ecc51300d5bcb48fdaf2b5b061988755"
+    },
+    {
+      "id": "mage-arcane",
+      "class_id": "mage",
+      "class_name": "法师",
+      "spec_id": "arcane",
+      "spec_name": "奥术",
+      "title": "奥法",
+      "path": "sequences/mage/arcane.txt",
+      "sha256": "5266bb616863588924e93d69a86e5da518cdae87faeeb0e82de39dfbe3b03094"
+    },
+    {
+      "id": "paladin-protection",
+      "class_id": "paladin",
+      "class_name": "圣骑士",
+      "spec_id": "protection",
+      "spec_name": "防护",
+      "title": "防骑（常规）",
+      "path": "sequences/paladin/protection.txt",
+      "sha256": "d02e45f0f247581385e470c1319abff98e28db1fa355d24d8d90b044553b8dc3"
+    },
+    {
+      "id": "paladin-protection-variant-wisdom",
+      "class_id": "paladin",
+      "class_name": "圣骑士",
+      "spec_id": "protection-variant-wisdom",
+      "spec_name": "防护",
+      "title": "防骑（智慧圣印）",
+      "path": "sequences/paladin/protection-variant-wisdom.txt",
+      "sha256": "3271a3b62843c1d4101a17d779a70b927d3ccb9c0001866c5fc4b3ebedccdeb9"
+    },
+    {
+      "id": "paladin-retribution",
+      "class_id": "paladin",
+      "class_name": "圣骑士",
+      "spec_id": "retribution",
+      "spec_name": "惩戒",
+      "title": "惩戒骑（常规）",
+      "path": "sequences/paladin/retribution.txt",
+      "sha256": "ff8f2ef733e8781240a344315454d8f49b32dfbceb93fd2986118f2029dea7ed"
+    },
+    {
+      "id": "paladin-retribution-variant-leveling",
+      "class_id": "paladin",
+      "class_name": "圣骑士",
+      "spec_id": "retribution-variant-leveling",
+      "spec_name": "惩戒",
+      "title": "惩戒骑（1-60练级）",
+      "path": "sequences/paladin/retribution-variant-leveling.txt",
+      "sha256": "d09ac214839ffc6eb8ca0d3e77193b1cd06026cebcbc90ed6bffa0240351ab56"
+    },
+    {
+      "id": "rogue-assassination",
+      "class_id": "rogue",
+      "class_name": "潜行者",
+      "spec_id": "assassination",
+      "spec_name": "奇袭",
+      "title": "毁伤贼",
+      "path": "sequences/rogue/assassination.txt",
+      "sha256": "9fdfdfc5ed3258deec62dc91b5475edabbb0922c222940093871169cc086377f"
+    },
+    {
+      "id": "rogue-outlaw",
+      "class_id": "rogue",
+      "class_name": "潜行者",
+      "spec_id": "outlaw",
+      "spec_name": "狂徒",
+      "title": "战斗剑贼",
+      "path": "sequences/rogue/outlaw.txt",
+      "sha256": "8fcb07ad2f06adf1825401e8425b8aad92f5f0c8fa0cce8c589c933050c4e0b3"
+    },
+    {
+      "id": "warrior-arms",
+      "class_id": "warrior",
+      "class_name": "战士",
+      "spec_id": "arms",
+      "spec_name": "武器",
+      "title": "武器战",
+      "path": "sequences/warrior/arms.txt",
+      "sha256": "3ca7a8739085e5ea1ccb40a33d14c33216027a08b1e437d76b5439ea8465a3ed"
+    },
+    {
+      "id": "warrior-fury",
+      "class_id": "warrior",
+      "class_name": "战士",
+      "spec_id": "fury",
+      "spec_name": "狂暴",
+      "title": "狂暴战",
+      "path": "sequences/warrior/fury.txt",
+      "sha256": "ceabe88942567f0c4cf6006ff47f1a92153f0a30131ab3ee8749eec4569075d0"
+    },
+    {
+      "id": "warrior-fury-variant-no-charge",
+      "class_id": "warrior",
+      "class_name": "战士",
+      "spec_id": "fury-variant-no-charge",
+      "spec_name": "狂暴",
+      "title": "狂暴战（无冲锋拦截）",
+      "path": "sequences/warrior/fury-variant-no-charge.txt",
+      "sha256": "3a6200d41ecf0d765a731c3b053b08fc9b3a1a0036507b3a923b3eea13221d70"
+    },
+    {
+      "id": "warrior-protection",
+      "class_id": "warrior",
+      "class_name": "战士",
+      "spec_id": "protection",
+      "spec_name": "防护",
+      "title": "防战（常规）",
+      "path": "sequences/warrior/protection.txt",
+      "sha256": "d113d8021f29779238940c7fb157b081d07821505a7b13721ca29a607f1afb1d"
+    },
+    {
+      "id": "warrior-protection-variant-revenge",
+      "class_id": "warrior",
+      "class_name": "战士",
+      "spec_id": "protection-variant-revenge",
+      "spec_name": "防护",
+      "title": "复仇战",
+      "path": "sequences/warrior/protection-variant-revenge.txt",
+      "sha256": "796b768594abc1800040943d19eef28e55b29b31a6d1e35ee067f5ac33a27617"
+    }
+  ]
 }
