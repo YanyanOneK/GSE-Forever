@@ -52,6 +52,16 @@
       "sha256": "64f309e84971b58760913b2b0346f7c1ff0f4ea03382b6b3bc3d02f2e9ac1e71"
     },
     {
+      "id": "hunter-marksmanship",
+      "class_id": "hunter",
+      "class_name": "猎人",
+      "spec_id": "marksmanship",
+      "spec_name": "射击",
+      "title": "射击猎",
+      "path": "sequences/hunter/marksmanship.txt",
+      "sha256": "990cb62866778852efe29260a46df04b984c8e211626d6c70ad9cc56cde37fea"
+    },
+    {
       "id": "hunter-survival",
       "class_id": "hunter",
       "class_name": "猎人",
