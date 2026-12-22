@@ -177,9 +177,9 @@
       "class_name": "战士",
       "spec_id": "protection",
       "spec_name": "防护",
-      "title": "防战（常规）",
+      "title": "防战",
       "path": "sequences/warrior/protection.txt",
-      "sha256": "d113d8021f29779238940c7fb157b081d07821505a7b13721ca29a607f1afb1d"
+      "sha256": "4b510d6a2fb6e9529d59dee6a506c8e60c84fbf4c09a969d71895f2f706c0211"
     },
     {
       "id": "warrior-protection-variant-revenge",
