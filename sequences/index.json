@@ -97,9 +97,9 @@
       "class_name": "圣骑士",
       "spec_id": "retribution",
       "spec_name": "惩戒",
-      "title": "惩戒骑（常规）",
+      "title": "惩戒骑",
       "path": "sequences/paladin/retribution.txt",
-      "sha256": "ff8f2ef733e8781240a344315454d8f49b32dfbceb93fd2986118f2029dea7ed"
+      "sha256": "cb6bec63e3dd699c953403f9b977aa26db8dd29ac7e3f3a67f9ee610656c54e4"
     },
     {
       "id": "paladin-retribution-variant-leveling",
