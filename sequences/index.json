@@ -87,9 +87,9 @@
       "class_name": "圣骑士",
       "spec_id": "protection",
       "spec_name": "防护",
-      "title": "防骑（常规）",
+      "title": "防骑",
       "path": "sequences/paladin/protection.txt",
-      "sha256": "d02e45f0f247581385e470c1319abff98e28db1fa355d24d8d90b044553b8dc3"
+      "sha256": "39745ae1920d3b009f8548a0ecf70e44074abd45dcf3943ad9fdd3c57e0ddbe0"
     },
     {
       "id": "paladin-protection-variant-wisdom",
