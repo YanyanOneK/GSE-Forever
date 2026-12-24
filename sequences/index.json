@@ -152,6 +152,16 @@
       "sha256": "8fcb07ad2f06adf1825401e8425b8aad92f5f0c8fa0cce8c589c933050c4e0b3"
     },
     {
+      "id": "warlock-affliction",
+      "class_id": "warlock",
+      "class_name": "术士",
+      "spec_id": "affliction",
+      "spec_name": "痛苦",
+      "title": "痛苦术",
+      "path": "sequences/warlock/affliction.txt",
+      "sha256": "e989a04972a1765b67f2f832538ddb1e838c258f999bd856cf814bf583d8cb53"
+    },
+    {
       "id": "warrior-arms",
       "class_id": "warrior",
       "class_name": "战士",
