@@ -122,6 +122,16 @@
       "sha256": "d09ac214839ffc6eb8ca0d3e77193b1cd06026cebcbc90ed6bffa0240351ab56"
     },
     {
+      "id": "priest-shadow",
+      "class_id": "priest",
+      "class_name": "牧师",
+      "spec_id": "shadow",
+      "spec_name": "暗影",
+      "title": "暗牧",
+      "path": "sequences/priest/shadow.txt",
+      "sha256": "4bff418a6e2d994ad7245f472925fcba1d2c383c139fe4c6658b2c2c0dac64d8"
+    },
+    {
       "id": "rogue-assassination",
       "class_id": "rogue",
       "class_name": "潜行者",
