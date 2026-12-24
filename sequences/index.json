@@ -27,9 +27,9 @@
       "class_name": "德鲁伊",
       "spec_id": "guardian",
       "spec_name": "守护",
-      "title": "熊德（满级）",
+      "title": "熊德",
       "path": "sequences/druid/guardian.txt",
-      "sha256": "e207071dead4a01cb244ea70a09b059012c931d2a9cb93da60bdb30848bd7a0a"
+      "sha256": "9a1ad0a4a0f2b040a12a90d47aa2d7b973a88f0a44da755095a5fd13056b4b08"
     },
     {
       "id": "druid-guardian-variant-leveling",
