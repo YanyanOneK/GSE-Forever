@@ -127,7 +127,7 @@
       "class_name": "潜行者",
       "spec_id": "assassination",
       "spec_name": "奇袭",
-      "title": "毁伤贼",
+      "title": "奇袭贼",
       "path": "sequences/rogue/assassination.txt",
       "sha256": "9fdfdfc5ed3258deec62dc91b5475edabbb0922c222940093871169cc086377f"
     },
