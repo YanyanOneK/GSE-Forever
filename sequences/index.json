@@ -162,6 +162,16 @@
       "sha256": "e989a04972a1765b67f2f832538ddb1e838c258f999bd856cf814bf583d8cb53"
     },
     {
+      "id": "warlock-destruction",
+      "class_id": "warlock",
+      "class_name": "术士",
+      "spec_id": "destruction",
+      "spec_name": "毁灭",
+      "title": "毁灭术",
+      "path": "sequences/warlock/destruction.txt",
+      "sha256": "99b8d4fa6697d89c5e71c23b03c7acae77db38eb7e109a4e613077fe5067cd25"
+    },
+    {
       "id": "warrior-arms",
       "class_id": "warrior",
       "class_name": "战士",
