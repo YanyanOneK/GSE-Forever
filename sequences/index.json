@@ -152,6 +152,16 @@
       "sha256": "ef028afaae5cc8cd7ce5b465ea615b4781a1489138e6bd29bdfc583fe3779095"
     },
     {
+      "id": "rogue-subtlety",
+      "class_id": "rogue",
+      "class_name": "潜行者",
+      "spec_id": "subtlety",
+      "spec_name": "敏锐",
+      "title": "敏锐贼",
+      "path": "sequences/rogue/subtlety.txt",
+      "sha256": "4dbc99a70e9bb6d3b7c441189b8c1ea014a0f760164d1595ca4c5831d9d9ad85"
+    },
+    {
       "id": "warlock-affliction",
       "class_id": "warlock",
       "class_name": "术士",
