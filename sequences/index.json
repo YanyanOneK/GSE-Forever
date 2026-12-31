@@ -189,7 +189,7 @@
       "spec_name": "武器",
       "title": "武器战",
       "path": "sequences/warrior/arms.txt",
-      "sha256": "a88b0e42c775e96e53451785ae288faebb0a6fbd9001b0c10244f82a551f7d39"
+      "sha256": "7c698f8301d75eb587c3ce66383e4f2ac2f94a2b6946eab679ba9308866be556"
     },
     {
       "id": "warrior-fury",
