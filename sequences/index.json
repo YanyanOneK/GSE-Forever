@@ -219,7 +219,7 @@
       "spec_name": "防护",
       "title": "防战",
       "path": "sequences/warrior/protection.txt",
-      "sha256": "c91f54058b592068f7275b29d2e1275300ee63f10e631f88f87a5ea60c466dac"
+      "sha256": "159988793dfc16b1d2b2d8b439665633d92a928d2d0b2b374ff797c4861d6906"
     },
     {
       "id": "warrior-protection-variant-revenge",
