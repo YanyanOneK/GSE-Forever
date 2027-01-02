@@ -162,6 +162,16 @@
       "sha256": "4dbc99a70e9bb6d3b7c441189b8c1ea014a0f760164d1595ca4c5831d9d9ad85"
     },
     {
+      "id": "shaman-elemental",
+      "class_id": "shaman",
+      "class_name": "萨满祭司",
+      "spec_id": "elemental",
+      "spec_name": "元素",
+      "title": "元素萨",
+      "path": "sequences/shaman/elemental.txt",
+      "sha256": "b41155687deffdcd176a86d15445227162733c9e79845d6daf8294c7d5723f94"
+    },
+    {
       "id": "shaman-enhancement",
       "class_id": "shaman",
       "class_name": "萨满祭司",
