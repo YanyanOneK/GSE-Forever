@@ -162,6 +162,16 @@
       "sha256": "4dbc99a70e9bb6d3b7c441189b8c1ea014a0f760164d1595ca4c5831d9d9ad85"
     },
     {
+      "id": "shaman-enhancement",
+      "class_id": "shaman",
+      "class_name": "萨满祭司",
+      "spec_id": "enhancement",
+      "spec_name": "增强",
+      "title": "增强萨",
+      "path": "sequences/shaman/enhancement.txt",
+      "sha256": "c76bd4e22027168c36662cddd0451c1137a7defad6223281160ad06469a7bf80"
+    },
+    {
       "id": "warlock-affliction",
       "class_id": "warlock",
       "class_name": "术士",
